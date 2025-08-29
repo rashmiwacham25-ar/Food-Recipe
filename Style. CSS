@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-singing: border-box;
+    font-family: roboto;
+}
+
+body{
+    with: 100%;
+    min-height: 100vh;
+     backround
+}
